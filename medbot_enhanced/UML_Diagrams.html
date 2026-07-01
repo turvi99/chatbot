@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>MedBot v2.0 — UML Diagrams</title>
+<style>
+  body { font-family: Arial, sans-serif; margin: 0; padding: 20px; background: #f5f5f5; color: #222; }
+  h1 { color: #1F4E79; border-bottom: 3px solid #2E75B6; padding-bottom: 8px; }
+  h2 { color: #2E75B6; margin-top: 40px; }
+  .diagram-box { background: white; border: 1px solid #ccc; border-radius: 8px; padding: 20px; margin: 20px 0; box-shadow: 0 2px 6px rgba(0,0,0,0.1); }
+  .cover { background: #1F4E79; color: white; text-align: center; padding: 40px 20px; border-radius: 8px; margin-bottom: 30px; }
+  .cover h1 { color: white; border-color: rgba(255,255,255,0.4); }
+  .cover p { color: #B8D4F0; font-size: 16px; }
+  svg { width: 100%; height: auto; }
+  .note { background: #FFF8E7; border-left: 4px solid #ED7D31; padding: 10px 16px; margin: 10px 0; border-radius: 0 4px 4px 0; font-size: 14px; }
+  @media print { body { background: white; } .diagram-box { box-shadow: none; border: 1px solid #999; page-break-inside: avoid; } }
+</style>
+</head>
+<body>
+
+<div class="cover">
+  <h1 style="border-color:rgba(255,255,255,0.3)">MedBot v2.0 — UML Diagrams</h1>
+  <p>AI-Powered Healthcare Chatbot | Software Engineering and Project Management</p>
+  <p>Team: Samarth Kumar Pal · Rakesh Kumar · Amber Kakkar · Akash Upadhyay</p>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════════════════════════
+     DIAGRAM 1: USE CASE DIAGRAM
+══════════════════════════════════════════════════════════════════════════════ -->
+<h2>1. Use Case Diagram</h2>
+<div class="diagram-box">
+<svg viewBox="0 0 900 640" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M1 1L9 5L1 9" fill="none" stroke="#444" stroke-width="1.5"/>
+    </marker>
+    <marker id="arr2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M1 1L9 5L1 9" fill="none" stroke="#888" stroke-width="1.5"/>
+    </marker>
+  </defs>
+
+  <!-- System boundary -->
+  <rect x="200" y="30" width="560" height="580" rx="12" fill="none" stroke="#2E75B6" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="480" y="24" text-anchor="middle" font-size="14" font-weight="bold" fill="#1F4E79" font-family="Arial">MedBot System Boundary</text>
+
+  <!-- Actor: Patient -->
+  <ellipse cx="80" cy="200" rx="22" ry="22" fill="#D5E8F0" stroke="#2E75B6" stroke-width="2"/>
+  <line x1="80" y1="222" x2="80" y2="270" stroke="#444" stroke-width="2"/>
+  <line x1="50" y1="245" x2="110" y2="245" stroke="#444" stroke-width="2"/>
+  <line x1="80" y1="270" x2="55" y2="305" stroke="#444" stroke-width="2"/>
+  <line x1="80" y1="270" x2="105" y2="305" stroke="#444" stroke-width="2"/>
+  <text x="80" y="325" text-anchor="middle" font-size="13" font-weight="bold" fill="#1F4E79" font-family="Arial">Patient /</text>
+  <text x="80" y="341" text-anchor="middle" font-size="13" font-weight="bold" fill="#1F4E79" font-family="Arial">User</text>
+
+  <!-- Actor: Doctor (external) -->
+  <ellipse cx="840" cy="320" rx="22" ry="22" fill="#E2EFDA" stroke="#70AD47" stroke-width="2"/>
+  <line x1="840" y1="342" x2="840" y2="390" stroke="#444" stroke-width="2"/>
+  <line x1="810" y1="365" x2="870" y2="365" stroke="#444" stroke-width="2"/>
+  <line x1="840" y1="390" x2="815" y2="425" stroke="#444" stroke-width="2"/>
+  <line x1="840" y1="390" x2="865" y2="425" stroke="#444" stroke-width="2"/>
+  <text x="840" y="445" text-anchor="middle" font-size="13" font-weight="bold" fill="#375623" font-family="Arial">Online</text>
+  <text x="840" y="461" text-anchor="middle" font-size="13" font-weight="bold" fill="#375623" font-family="Arial">Doctor</text>
+
+  <!-- Use cases (ellipses) -->
+  <!-- UC1 -->
+  <ellipse cx="390" cy="100" rx="120" ry="28" fill="#D5E8F0" stroke="#2E75B6" stroke-width="1.5"/>
+  <text x="390" y="105" text-anchor="middle" font-size="12" fill="#1F4E79" font-family="Arial" font-weight="bold">Enter Symptoms</text>
+
+  <!-- UC2 -->
+  <ellipse cx="640" cy="100" rx="120" ry="28" fill="#D5E8F0" stroke="#2E75B6" stroke-width="1.5"/>
+  <text x="640" y="105" text-anchor="middle" font-size="12" fill="#1F4E79" font-family="Arial" font-weight="bold">Get Disease Information</text>
+
+  <!-- UC3 -->
+  <ellipse cx="390" cy="200" rx="120" ry="28" fill="#D5E8F0" stroke="#2E75B6" stroke-width="1.5"/>
+  <text x="390" y="205" text-anchor="middle" font-size="12" fill="#1F4E79" font-family="Arial" font-weight="bold">View Prevention / Medicines</text>
+
+  <!-- UC4 -->
+  <ellipse cx="640" cy="200" rx="120" ry="28" fill="#FCE8D5" stroke="#ED7D31" stroke-width="1.5"/>
+  <text x="640" y="205" text-anchor="middle" font-size="12" fill="#7F3F00" font-family="Arial" font-weight="bold">Emergency Alert</text>
+
+  <!-- UC5 -->
+  <ellipse cx="390" cy="310" rx="120" ry="28" fill="#D5E8F0" stroke="#2E75B6" stroke-width="1.5"/>
+  <text x="390" y="315" text-anchor="middle" font-size="12" fill="#1F4E79" font-family="Arial" font-weight="bold">Calculate BMI</text>
+
+  <!-- UC6 -->
+  <ellipse cx="640" cy="310" rx="120" ry="28" fill="#D5E8F0" stroke="#2E75B6" stroke-width="1.5"/>
+  <text x="640" y="315" text-anchor="middle" font-size="12" fill="#1F4E79" font-family="Arial" font-weight="bold">Request Consultation</text>
+
+  <!-- UC7 -->
+  <ellipse cx="390" cy="420" rx="120" ry="28" fill="#D5E8F0" stroke="#2E75B6" stroke-width="1.5"/>
+  <text x="390" y="425" text-anchor="middle" font-size="12" fill="#1F4E79" font-family="Arial" font-weight="bold">Save Chat Log</text>
+
+  <!-- UC8 -->
+  <ellipse cx="640" cy="420" rx="120" ry="28" fill="#D5E8F0" stroke="#2E75B6" stroke-width="1.5"/>
+  <text x="640" y="425" text-anchor="middle" font-size="12" fill="#1F4E79" font-family="Arial" font-weight="bold">Change Theme / Font</text>
+
+  <!-- UC9 -->
+  <ellipse cx="515" cy="540" rx="120" ry="28" fill="#E2EFDA" stroke="#70AD47" stroke-width="1.5"/>
+  <text x="515" y="545" text-anchor="middle" font-size="12" fill="#375623" font-family="Arial" font-weight="bold">Classify Intent (Neural Net)</text>
+
+  <!-- Connections: Patient -> all UCs -->
+  <line x1="102" y1="200" x2="265" y2="127" stroke="#2E75B6" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="102" y1="210" x2="265" y2="200" stroke="#2E75B6" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="102" y1="220" x2="265" y2="290" stroke="#2E75B6" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="102" y1="260" x2="265" y2="310" stroke="#2E75B6" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="102" y1="270" x2="265" y2="400" stroke="#2E75B6" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="102" y1="280" x2="515" y2="190" stroke="#2E75B6" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="102" y1="290" x2="515" y2="283" stroke="#2E75B6" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="102" y1="300" x2="515" y2="393" stroke="#2E75B6" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- include arrow: Enter Symptoms -> Classify Intent -->
+  <line x1="390" y1="128" x2="480" y2="515" stroke="#888" stroke-width="1.2" stroke-dasharray="5 3" marker-end="url(#arr2)"/>
+  <text x="415" y="360" font-size="10" fill="#666" font-family="Arial" font-style="italic">«include»</text>
+
+  <!-- extend: Emergency keyword -> Emergency Alert -->
+  <line x1="510" y1="100" x2="518" y2="172" stroke="#888" stroke-width="1.2" stroke-dasharray="5 3" marker-end="url(#arr2)"/>
+  <text x="528" y="148" font-size="10" fill="#666" font-family="Arial" font-style="italic">«extend»</text>
+
+  <!-- Doctor -> Consultation -->
+  <line x1="818" y1="320" x2="762" y2="310" stroke="#70AD47" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <text x="450" y="625" text-anchor="middle" font-size="11" fill="#888" font-family="Arial">Figure 1: MedBot v2.0 Use Case Diagram</text>
+</svg>
+<div class="note">Key: Blue ellipses = patient-facing use cases | Orange = emergency feature | Green = system-internal | Dashed arrows = include/extend relationships</div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════════════════════════
+     DIAGRAM 2: CLASS DIAGRAM
+══════════════════════════════════════════════════════════════════════════════ -->
+<h2>2. Class Diagram</h2>
+<div class="diagram-box">
+<svg viewBox="0 0 900 680" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="comp" viewBox="0 0 12 12" refX="12" refY="6" markerWidth="10" markerHeight="10" orient="auto">
+      <polygon points="0,6 6,0 12,6 6,12" fill="#2E75B6" stroke="#2E75B6"/>
+    </marker>
+    <marker id="assoc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M1 1L9 5L1 9" fill="none" stroke="#444" stroke-width="1.5"/>
+    </marker>
+    <marker id="dep" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M1 1L9 5L1 9" fill="none" stroke="#888" stroke-width="1.5"/>
+    </marker>
+  </defs>
+
+  <!-- CLASS: ChatInterface -->
+  <rect x="30" y="40" width="230" height="220" rx="4" fill="#D5E8F0" stroke="#2E75B6" stroke-width="2"/>
+  <rect x="30" y="40" width="230" height="32" rx="4" fill="#2E75B6"/>
+  <text x="145" y="61" text-anchor="middle" font-size="13" font-weight="bold" fill="white" font-family="Arial">ChatInterface</text>
+  <line x1="30" y1="72" x2="260" y2="72" stroke="#2E75B6" stroke-width="1.5"/>
+  <text x="40" y="90" font-size="11" fill="#1F4E79" font-family="Arial">- tl_bg: str</text>
+  <text x="40" y="106" font-size="11" fill="#1F4E79" font-family="Arial">- tl_fg: str</text>
+  <text x="40" y="122" font-size="11" fill="#1F4E79" font-family="Arial">- font: str</text>
+  <line x1="30" y1="134" x2="260" y2="134" stroke="#aaa" stroke-width="1"/>
+  <text x="40" y="152" font-size="11" fill="#444" font-family="Arial">+ send_message_insert()</text>
+  <text x="40" y="168" font-size="11" fill="#444" font-family="Arial">+ save_chat()</text>
+  <text x="40" y="184" font-size="11" fill="#444" font-family="Arial">+ clear_chat()</text>
+  <text x="40" y="200" font-size="11" fill="#444" font-family="Arial">+ check_emergency()</text>
+  <text x="40" y="216" font-size="11" fill="#444" font-family="Arial">+ open_bmi()</text>
+  <text x="40" y="232" font-size="11" fill="#444" font-family="Arial">+ color_theme_*()</text>
+  <text x="40" y="248" font-size="11" fill="#444" font-family="Arial">+ font_change_*()</text>
+
+  <!-- CLASS: ChatbotEngine -->
+  <rect x="340" y="40" width="230" height="200" rx="4" fill="#D5E8F0" stroke="#2E75B6" stroke-width="2"/>
+  <rect x="340" y="40" width="230" height="32" rx="4" fill="#2E75B6"/>
+  <text x="455" y="61" text-anchor="middle" font-size="13" font-weight="bold" fill="white" font-family="Arial">ChatbotEngine</text>
+  <line x1="340" y1="72" x2="570" y2="72" stroke="#2E75B6" stroke-width="1.5"/>
+  <text x="350" y="90" font-size="11" fill="#1F4E79" font-family="Arial">- words: list</text>
+  <text x="350" y="106" font-size="11" fill="#1F4E79" font-family="Arial">- classes: list</text>
+  <text x="350" y="122" font-size="11" fill="#1F4E79" font-family="Arial">- model: KerasModel</text>
+  <text x="350" y="138" font-size="11" fill="#1F4E79" font-family="Arial">- lemmatizer: WordNetLemmatizer</text>
+  <line x1="340" y1="150" x2="570" y2="150" stroke="#aaa" stroke-width="1"/>
+  <text x="350" y="168" font-size="11" fill="#444" font-family="Arial">+ clean_up_sentence()</text>
+  <text x="350" y="184" font-size="11" fill="#444" font-family="Arial">+ bag_of_words()</text>
+  <text x="350" y="200" font-size="11" fill="#444" font-family="Arial">+ predict_class()</text>
+  <text x="350" y="216" font-size="11" fill="#444" font-family="Arial">+ get_response()</text>
+  <text x="350" y="232" font-size="11" fill="#444" font-family="Arial">+ chat()</text>
+
+  <!-- CLASS: BMICalculator -->
+  <rect x="30" y="320" width="230" height="160" rx="4" fill="#E2EFDA" stroke="#70AD47" stroke-width="2"/>
+  <rect x="30" y="320" width="230" height="32" rx="4" fill="#70AD47"/>
+  <text x="145" y="341" text-anchor="middle" font-size="13" font-weight="bold" fill="white" font-family="Arial">BMICalculator</text>
+  <line x1="30" y1="352" x2="260" y2="352" stroke="#70AD47" stroke-width="1.5"/>
+  <text x="40" y="370" font-size="11" fill="#375623" font-family="Arial">- weight: float</text>
+  <text x="40" y="386" font-size="11" fill="#375623" font-family="Arial">- height: float</text>
+  <line x1="30" y1="398" x2="260" y2="398" stroke="#aaa" stroke-width="1"/>
+  <text x="40" y="416" font-size="11" fill="#444" font-family="Arial">+ calculate()</text>
+  <text x="40" y="432" font-size="11" fill="#444" font-family="Arial">+ get_category(bmi)</text>
+  <text x="40" y="448" font-size="11" fill="#444" font-family="Arial">+ display_result()</text>
+
+  <!-- CLASS: IntentDatabase -->
+  <rect x="340" y="300" width="230" height="180" rx="4" fill="#FCE8D5" stroke="#ED7D31" stroke-width="2"/>
+  <rect x="340" y="300" width="230" height="32" rx="4" fill="#ED7D31"/>
+  <text x="455" y="321" text-anchor="middle" font-size="13" font-weight="bold" fill="white" font-family="Arial">IntentDatabase</text>
+  <line x1="340" y1="332" x2="570" y2="332" stroke="#ED7D31" stroke-width="1.5"/>
+  <text x="350" y="350" font-size="11" fill="#7F3F00" font-family="Arial">- intents: list[dict]</text>
+  <text x="350" y="366" font-size="11" fill="#7F3F00" font-family="Arial">- file_path: str</text>
+  <line x1="340" y1="378" x2="570" y2="378" stroke="#aaa" stroke-width="1"/>
+  <text x="350" y="396" font-size="11" fill="#444" font-family="Arial">+ load(file_path)</text>
+  <text x="350" y="412" font-size="11" fill="#444" font-family="Arial">+ get_intent(tag)</text>
+  <text x="350" y="428" font-size="11" fill="#444" font-family="Arial">+ get_all_tags()</text>
+  <text x="350" y="444" font-size="11" fill="#444" font-family="Arial">+ get_patterns(tag)</text>
+  <text x="350" y="460" font-size="11" fill="#444" font-family="Arial">+ get_responses(tag)</text>
+
+  <!-- CLASS: TrainingModule -->
+  <rect x="650" y="40" width="230" height="200" rx="4" fill="#F2F2F2" stroke="#888" stroke-width="2"/>
+  <rect x="650" y="40" width="230" height="32" rx="4" fill="#888"/>
+  <text x="765" y="61" text-anchor="middle" font-size="13" font-weight="bold" fill="white" font-family="Arial">TrainingModule</text>
+  <line x1="650" y1="72" x2="880" y2="72" stroke="#888" stroke-width="1.5"/>
+  <text x="660" y="90" font-size="11" fill="#444" font-family="Arial">- training_data: list</text>
+  <text x="660" y="106" font-size="11" fill="#444" font-family="Arial">- model: Sequential</text>
+  <line x1="650" y1="118" x2="880" y2="118" stroke="#aaa" stroke-width="1"/>
+  <text x="660" y="136" font-size="11" fill="#444" font-family="Arial">+ preprocess_intents()</text>
+  <text x="660" y="152" font-size="11" fill="#444" font-family="Arial">+ build_model()</text>
+  <text x="660" y="168" font-size="11" fill="#444" font-family="Arial">+ train(epochs)</text>
+  <text x="660" y="184" font-size="11" fill="#444" font-family="Arial">+ save_model()</text>
+  <text x="660" y="200" font-size="11" fill="#444" font-family="Arial">+ save_vocabulary()</text>
+  <text x="660" y="216" font-size="11" fill="#444" font-family="Arial">+ save_classes()</text>
+
+  <!-- CLASS: EmergencyDetector -->
+  <rect x="650" y="300" width="230" height="160" rx="4" fill="#FDECEA" stroke="#C00000" stroke-width="2"/>
+  <rect x="650" y="300" width="230" height="32" rx="4" fill="#C00000"/>
+  <text x="765" y="321" text-anchor="middle" font-size="13" font-weight="bold" fill="white" font-family="Arial">EmergencyDetector</text>
+  <line x1="650" y1="332" x2="880" y2="332" stroke="#C00000" stroke-width="1.5"/>
+  <text x="660" y="350" font-size="11" fill="#7B0000" font-family="Arial">- keywords: list[str]</text>
+  <line x1="650" y1="362" x2="880" y2="362" stroke="#aaa" stroke-width="1"/>
+  <text x="660" y="380" font-size="11" fill="#444" font-family="Arial">+ detect(message): bool</text>
+  <text x="660" y="396" font-size="11" fill="#444" font-family="Arial">+ show_alert()</text>
+  <text x="660" y="412" font-size="11" fill="#444" font-family="Arial">+ get_contacts(): dict</text>
+
+  <!-- Relationships -->
+  <!-- ChatInterface uses ChatbotEngine -->
+  <line x1="260" y1="140" x2="340" y2="140" stroke="#2E75B6" stroke-width="2" marker-end="url(#comp)"/>
+  <text x="280" y="132" font-size="10" fill="#2E75B6" font-family="Arial" font-style="italic">uses</text>
+
+  <!-- ChatInterface has BMICalculator -->
+  <line x1="145" y1="260" x2="145" y2="320" stroke="#70AD47" stroke-width="1.5" stroke-dasharray="5 3" marker-end="url(#assoc)"/>
+  <text x="148" y="295" font-size="10" fill="#375623" font-family="Arial" font-style="italic">opens</text>
+
+  <!-- ChatInterface has EmergencyDetector -->
+  <line x1="260" y1="170" x2="650" y2="350" stroke="#C00000" stroke-width="1.5" stroke-dasharray="5 3" marker-end="url(#dep)"/>
+  <text x="440" y="240" font-size="10" fill="#C00000" font-family="Arial" font-style="italic">«uses»</text>
+
+  <!-- ChatbotEngine uses IntentDatabase -->
+  <line x1="455" y1="240" x2="455" y2="300" stroke="#ED7D31" stroke-width="1.5" marker-end="url(#assoc)"/>
+  <text x="460" y="278" font-size="10" fill="#7F3F00" font-family="Arial" font-style="italic">reads</text>
+
+  <!-- TrainingModule uses IntentDatabase -->
+  <line x1="650" y1="140" x2="570" y2="140" stroke="#888" stroke-width="1.5" stroke-dasharray="5 3" marker-end="url(#dep)"/>
+  <text x="585" y="130" font-size="10" fill="#555" font-family="Arial" font-style="italic">«uses»</text>
+
+  <text x="450" y="640" text-anchor="middle" font-size="11" fill="#888" font-family="Arial">Figure 2: MedBot v2.0 Class Diagram (Simplified UML)</text>
+</svg>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════════════════════════
+     DIAGRAM 3: SEQUENCE DIAGRAM — Chat Interaction
+══════════════════════════════════════════════════════════════════════════════ -->
+<h2>3. Sequence Diagram — Chat Interaction Flow</h2>
+<div class="diagram-box">
+<svg viewBox="0 0 900 700" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="sarr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M1 1L9 5L1 9" fill="none" stroke="#2E75B6" stroke-width="1.5"/>
+    </marker>
+    <marker id="rarr" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M9 1L1 5L9 9" fill="none" stroke="#70AD47" stroke-width="1.5"/>
+    </marker>
+    <marker id="earr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M1 1L9 5L1 9" fill="none" stroke="#C00000" stroke-width="1.5"/>
+    </marker>
+  </defs>
+
+  <!-- Lifeline boxes -->
+  <rect x="30" y="20" width="110" height="36" rx="4" fill="#D5E8F0" stroke="#2E75B6" stroke-width="2"/>
+  <text x="85" y="43" text-anchor="middle" font-size="12" font-weight="bold" fill="#1F4E79" font-family="Arial">User</text>
+
+  <rect x="200" y="20" width="130" height="36" rx="4" fill="#D5E8F0" stroke="#2E75B6" stroke-width="2"/>
+  <text x="265" y="43" text-anchor="middle" font-size="12" font-weight="bold" fill="#1F4E79" font-family="Arial">ChatInterface</text>
+
+  <rect x="400" y="20" width="130" height="36" rx="4" fill="#FCE8D5" stroke="#ED7D31" stroke-width="2"/>
+  <text x="465" y="43" text-anchor="middle" font-size="12" font-weight="bold" fill="#7F3F00" font-family="Arial">EmergencyDetector</text>
+
+  <rect x="600" y="20" width="130" height="36" rx="4" fill="#D5E8F0" stroke="#2E75B6" stroke-width="2"/>
+  <text x="665" y="43" text-anchor="middle" font-size="12" font-weight="bold" fill="#1F4E79" font-family="Arial">ChatbotEngine</text>
+
+  <rect x="790" y="20" width="90" height="36" rx="4" fill="#F2F2F2" stroke="#888" stroke-width="2"/>
+  <text x="835" y="43" text-anchor="middle" font-size="12" font-weight="bold" fill="#444" font-family="Arial">intents.json</text>
+
+  <!-- Lifelines -->
+  <line x1="85"  y1="56" x2="85"  y2="680" stroke="#2E75B6" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="265" y1="56" x2="265" y2="680" stroke="#2E75B6" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="465" y1="56" x2="465" y2="680" stroke="#ED7D31" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="665" y1="56" x2="665" y2="680" stroke="#2E75B6" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="835" y1="56" x2="835" y2="680" stroke="#888" stroke-width="1" stroke-dasharray="4 4"/>
+
+  <!-- Activation bars -->
+  <rect x="258" y="100" width="14" height="540" fill="#B8D4F0" stroke="#2E75B6" stroke-width="1"/>
+  <rect x="658" y="210" width="14" height="360" fill="#B8D4F0" stroke="#2E75B6" stroke-width="1"/>
+  <rect x="458" y="130" width="14" height="80" fill="#FCE8D5" stroke="#ED7D31" stroke-width="1"/>
+
+  <!-- Step labels -->
+  <!-- 1: User types -->
+  <text x="5" y="98" font-size="10" fill="#888" font-family="Arial">1</text>
+  <line x1="85" y1="100" x2="258" y2="100" stroke="#2E75B6" stroke-width="1.5" marker-end="url(#sarr)"/>
+  <text x="155" y="94" text-anchor="middle" font-size="11" fill="#1F4E79" font-family="Arial">type message + press Send</text>
+
+  <!-- 2: Check emergency -->
+  <text x="5" y="138" font-size="10" fill="#888" font-family="Arial">2</text>
+  <line x1="272" y1="140" x2="458" y2="140" stroke="#C00000" stroke-width="1.5" marker-end="url(#earr)"/>
+  <text x="360" y="133" text-anchor="middle" font-size="11" fill="#C00000" font-family="Arial">check_emergency(message)</text>
+
+  <!-- 3: [alt] emergency found -->
+  <rect x="170" y="155" width="720" height="55" rx="4" fill="none" stroke="#C00000" stroke-width="1" stroke-dasharray="6 3"/>
+  <text x="180" y="171" font-size="10" fill="#C00000" font-family="Arial" font-style="italic">[alt] emergency keywords detected</text>
+  <line x1="458" y1="185" x2="272" y2="185" stroke="#C00000" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#rarr)"/>
+  <text x="360" y="179" text-anchor="middle" font-size="11" fill="#C00000" font-family="Arial">show_emergency_popup()</text>
+
+  <!-- 4: tokenise -->
+  <text x="5" y="228" font-size="10" fill="#888" font-family="Arial">3</text>
+  <line x1="272" y1="228" x2="658" y2="228" stroke="#2E75B6" stroke-width="1.5" marker-end="url(#sarr)"/>
+  <text x="460" y="221" text-anchor="middle" font-size="11" fill="#1F4E79" font-family="Arial">chat(message)</text>
+
+  <!-- 5: tokenise + lemmatise -->
+  <text x="5" y="270" font-size="10" fill="#888" font-family="Arial">4</text>
+  <rect x="648" y="258" width="110" height="28" rx="3" fill="#EDF4FF" stroke="#2E75B6" stroke-width="1"/>
+  <text x="703" y="277" text-anchor="middle" font-size="10" fill="#1F4E79" font-family="Arial">tokenise + lemmatise</text>
+
+  <!-- 6: bag of words -->
+  <text x="5" y="310" font-size="10" fill="#888" font-family="Arial">5</text>
+  <rect x="648" y="298" width="110" height="28" rx="3" fill="#EDF4FF" stroke="#2E75B6" stroke-width="1"/>
+  <text x="703" y="317" text-anchor="middle" font-size="10" fill="#1F4E79" font-family="Arial">bag_of_words()</text>
+
+  <!-- 7: neural net predict -->
+  <text x="5" y="350" font-size="10" fill="#888" font-family="Arial">6</text>
+  <rect x="648" y="338" width="110" height="28" rx="3" fill="#EDF4FF" stroke="#2E75B6" stroke-width="1"/>
+  <text x="703" y="357" text-anchor="middle" font-size="10" fill="#1F4E79" font-family="Arial">model.predict(BoW)</text>
+
+  <!-- 8: load intents -->
+  <text x="5" y="390" font-size="10" fill="#888" font-family="Arial">7</text>
+  <line x1="672" y1="390" x2="790" y2="390" stroke="#888" stroke-width="1.5" marker-end="url(#sarr)"/>
+  <text x="725" y="383" text-anchor="middle" font-size="11" fill="#555" font-family="Arial">read intents</text>
+
+  <!-- 9: return intents -->
+  <line x1="790" y1="410" x2="672" y2="410" stroke="#70AD47" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#rarr)"/>
+  <text x="725" y="404" text-anchor="middle" font-size="11" fill="#375623" font-family="Arial">intent data</text>
+
+  <!-- 10: get response -->
+  <text x="5" y="450" font-size="10" fill="#888" font-family="Arial">8</text>
+  <rect x="648" y="438" width="110" height="28" rx="3" fill="#EDF4FF" stroke="#2E75B6" stroke-width="1"/>
+  <text x="703" y="457" text-anchor="middle" font-size="10" fill="#1F4E79" font-family="Arial">get_response()</text>
+
+  <!-- 11: return response -->
+  <text x="5" y="495" font-size="10" fill="#888" font-family="Arial">9</text>
+  <line x1="658" y1="495" x2="272" y2="495" stroke="#70AD47" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#rarr)"/>
+  <text x="460" y="488" text-anchor="middle" font-size="11" fill="#375623" font-family="Arial">response text</text>
+
+  <!-- 12: display in chat -->
+  <text x="5" y="535" font-size="10" fill="#888" font-family="Arial">10</text>
+  <rect x="250" y="523" width="130" height="28" rx="3" fill="#D5E8F0" stroke="#2E75B6" stroke-width="1"/>
+  <text x="315" y="542" text-anchor="middle" font-size="10" fill="#1F4E79" font-family="Arial">display in chat window</text>
+
+  <!-- 13: update timestamp -->
+  <text x="5" y="575" font-size="10" fill="#888" font-family="Arial">11</text>
+  <rect x="250" y="563" width="130" height="28" rx="3" fill="#D5E8F0" stroke="#2E75B6" stroke-width="1"/>
+  <text x="315" y="582" text-anchor="middle" font-size="10" fill="#1F4E79" font-family="Arial">update timestamp label</text>
+
+  <!-- 14: user sees response -->
+  <text x="5" y="618" font-size="10" fill="#888" font-family="Arial">12</text>
+  <line x1="258" y1="618" x2="85" y2="618" stroke="#70AD47" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#rarr)"/>
+  <text x="170" y="611" text-anchor="middle" font-size="11" fill="#375623" font-family="Arial">sees response + timestamp</text>
+
+  <text x="450" y="670" text-anchor="middle" font-size="11" fill="#888" font-family="Arial">Figure 3: MedBot v2.0 Sequence Diagram — Send Message Flow</text>
+</svg>
+</div>
+
+<p style="text-align:center;color:#888;font-size:13px;margin-top:30px;">
+  MedBot v2.0 — UML Diagrams | Software Engineering and Project Management Final Project | 2025
+</p>
+</body>
+</html>
