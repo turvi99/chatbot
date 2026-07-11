@@ -48,7 +48,7 @@
 | **Model Architecture** | 3-layer Dense Neural Network (128 → 64 → softmax) |
 | **Test Coverage** | 41 unit tests across 5 test classes |
 | **Emergency Response** | Real-time keyword detection with popup alerts |
-| **GUI Themes** | 5 customizable color themes + 6 font options |
+| **GUI Themes** | 5 customizable color themes + 5 font options |
 
 ---
 
@@ -182,7 +182,7 @@ Export conversations as timestamped `.txt` files via File → Save Chat Log
 | Turquoise | Teal | White |
 | Hacker | Black | Green |
 
-### 🔤 6 Font Options
+### 🔤 5 Font Options
 Default/Verdana · Times · System · Helvetica · Fixedsys
 
 ### 🩺 Doctor Consultation Links
@@ -302,7 +302,7 @@ pytest test_chatbot.py -v
 | Test Class | Tests | What It Validates |
 |:-----------|:-----:|:------------------|
 | `TestIntentsJSON` | 12 | Data integrity — JSON schema, unique tags, disease coverage |
-| `TestEmergencyDetection` | 11 | Emergency keyword detection — positive & negative cases, case-insensitivity |
+| `TestEmergencyDetection` | 14 | Emergency keyword detection — 8 positive, 5 negative (parametrized), case-insensitivity |
 | `TestBMICalculator` | 7 | BMI formula accuracy, all 4 categories, edge cases (zero height) |
 | `TestTrainingInputs` | 4 | Training data validation — types, minimum disease count |
 | `TestResponseQuality` | 4 | Response content — emergency numbers, URLs, medicine mentions |
